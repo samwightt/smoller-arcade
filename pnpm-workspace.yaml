@@ -1,0 +1,22 @@
+packages:
+  - apps/*
+  - packages/*
+  - tools/*
+
+catalog:
+  "@effect/platform-node": ^4.2.1
+  "@effect/ui-devtools": ^4.2.1
+  "@types/node": ^26.6.5
+  effect: ^4.2.1
+  typescript: ^7.0.2
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
+  vite-plus: 1.11.1
+
+catalogMode: prefer
+
+overrides:
+  vite@*: "catalog:"
+
+# Vite+ manages the Node.js and pnpm versions pinned in package.json.
+pmOnFail: ignore
+runtimeOnFail: ignore
