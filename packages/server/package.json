@@ -4,10 +4,13 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./protocol": "./src/protocol.ts"
   },
   "dependencies": {
-    "partyserver": "catalog:"
+    "effect": "catalog:",
+    "partyserver": "catalog:",
+    "typed-party": "workspace:*"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "catalog:",
