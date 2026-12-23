@@ -23,5 +23,6 @@
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
-  }
+  },
+  "exclude": ["worker", "cloudflare.config.ts", "dist"]
 }
