@@ -2,6 +2,10 @@ import cloudflare from "@cloudflare/oxlint-config/vite-plus";
 import { defineConfig } from "vite-plus";
 
 export default defineConfig({
+  // Run on staged files by the pre-commit hook in .vite-hooks.
+  staged: {
+    "*": "vp check --fix",
+  },
   fmt: {},
   lint: {
     extends: [cloudflare],

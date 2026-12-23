@@ -12,3 +12,5 @@ vp run dev
 ```
 
 Run `vp run ready` to format-check, lint, type-check, test and build everything.
+
+`vp install` also sets up a pre-commit hook that formats, lints and type-checks staged files. To skip it once, use `git commit --no-verify`. GitHub Actions runs the same checks and the tests on every push.
