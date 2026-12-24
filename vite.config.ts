@@ -19,6 +19,11 @@ export default defineConfig({
       "vite-plus/prefer-vite-plus-imports": "error",
     },
     overrides: [
+      {
+        // `import * as entrypoint` lets the config infer the Worker's types.
+        files: ["**/cloudflare.config.ts"],
+        rules: { "import/no-namespace": "off" },
+      },
       { files: ["**/*.svelte", "**/*.svelte.ts", "**/*.svelte.js"], env: { svelte: true } },
       { files: ["**/*.vue"], env: { vue: true } },
     ],
